@@ -17,7 +17,12 @@ export default function index() {
         // presentationStyle="pageSheet"
       >
         <View style={{ flex: 1, backgroundColor: "lightblue", padding: 60 }}>
-          <Text>Modal conetnt</Text>
+          <Text>
+            Modal content Lorem ipsum dolor, sit amet consectetur adipisicing
+            elit. Est delectus autem at eveniet. Deserunt animi accusantium
+            maiores esse, sed eos quia repellat dolore fugiat delectus at a, et
+            quibusdam hic!
+          </Text>
           <Button
             title="Close"
             color="green"
